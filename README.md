@@ -1,6 +1,7 @@
 # Awesome AI Trading [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Links](https://github.com/bernhardbrugger/awesome-ai-trading/actions/workflows/links.yml/badge.svg)](https://github.com/bernhardbrugger/awesome-ai-trading/actions/workflows/links.yml) [![CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](LICENSE)
 
 <a href="https://www.saashub.com/superdesk-one?utm_source=badge&utm_campaign=badge&utm_content=superdesk-one&badge_variant=color&badge_kind=approved" target="_blank"><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="Superdesk.one badge" width="150" style="max-width: 150px;"/></a>
+[![contextdog status](https://contextdog.com/badge/one.superdesk/superdesk-mcp.svg)](https://contextdog.com/s/one.superdesk/superdesk-mcp)
 [![Measured by Faceabot](https://faceabot.com/badge/one.superdesk/superdesk-mcp.svg)](https://faceabot.com/tools/one.superdesk/superdesk-mcp)
 
 > A curated list of tools, data, papers and learning material for AI/ML-driven trading and quantitative finance: classic backtesting and machine learning, plus LLM agents, MCP servers and time-series foundation models.
